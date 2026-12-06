@@ -103,5 +103,3 @@ The original dataset was inspected and cleaned before performing EDA.
 
 **Aditya Gupta**
 
-- GitHub: [@Adiz24](https://github.com/Adiz24)
-- Project Repository: [Superstore Sales EDA](https://github.com/Adiz24/Superstore-Sales-EDA)
