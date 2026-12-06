@@ -1,72 +1,30 @@
 
 # 📊 Superstore Sales Analysis Using Python
 
-A beginner-friendly **Exploratory Data Analysis (EDA)** project using Python. This project focuses on analysing the Sample Superstore dataset to understand sales, profit, discounts, customer segments and product performance through data cleaning, statistical analysis and visualizations.
+An Exploratory Data Analysis (EDA) project using Python to analyse the Sample Superstore dataset. This project explores sales, profit, discounts, customer segments and product performance through data cleaning, statistical analysis and visualisation to identify meaningful business insights.
 
-## ✨ Features
+## Project Overview
 
-- 📂 Load and explore the Sample Superstore dataset.
-- 🔍 Understand dataset structure, dimensions and data types.
-- 🧹 Identify and handle missing values.
-- 🔄 Check duplicate records.
-- 🔢 Convert columns into appropriate data types.
-- 📊 Analyse sales across different product categories.
-- 🏆 Identify top-performing sub-categories.
-- 👥 Analyse sales across customer segments.
-- 🌍 Compare sales across different regions and states.
-- 📈 Explore the relationship between Sales and Profit.
-- 💰 Analyse the relationship between Discounts and Profit.
-- 📉 Study data distributions using histograms.
-- 🔥 Perform correlation analysis using a heatmap.
-- 📦 Identify outliers using boxplots.
+The objective of this project is to understand retail business performance, identify sales performance patterns and examine factors affecting profitability.
 
-## 🛠️ Technologies Used
+The analysis covers:
+- Data exploration, cleaning and preprocessing.
+- Sales performance across categories, sub-categories, segments and regions.
+- Relationships between Sales, Profit and Discount.
+- Statistical distributions, correlations and outlier detection.
+
+## Technologies Used
 
 - **Programming Language:** Python 3
 - **Platform:** Google Colab
 - **Libraries:**
   - `pandas` – Data manipulation and analysis.
   - `numpy` – Numerical operations.
-  - `matplotlib` – Data visualization.
-  - `seaborn` – Statistical data visualization.
+  - `matplotlib` – Data visualisation.
+  - `seaborn` – Statistical visualisation.
   - `openpyxl` – Reading Excel files.
 
-### Python Concepts Used
-
-- Variables and Data Types
-- Data Loading and Inspection
-- Data Cleaning and Preprocessing
-- Missing Value Handling
-- Duplicate Value Checking
-- Data Type Conversion
-- GroupBy and Aggregation
-- Statistical Analysis
-- Data Visualization
-- Correlation Analysis
-- Outlier Detection
-
-## 📂 Project Structure
-
-```text
-Superstore-Sales-EDA/
-│
-├── Dataset/
-│   ├── Sample_Superstore_Raw.xlsx
-│   └── Superstore_Cleaned.xlsx
-│
-├── Notebook/
-│   └── Superstore_Sales_EDA.ipynb
-│
-├── Documentation/
-│   ├── Problem_Statement.md
-│   ├── Business_Questions.md
-│   └── Data_Dictionary.md
-│
-├── README.md
-└── Requirements.txt
-```
-
-## 🚀 Getting Started
+## Getting Started
 
 ### 1. Clone the Repository
 
@@ -80,54 +38,27 @@ git clone https://github.com/Adiz24/Superstore-Sales-EDA.git
 cd Superstore-Sales-EDA
 ```
 
-### 3. Open the Notebook
+### 3. Install Required Libraries
 
-Open the `.ipynb` file using Google Colab or Jupyter Notebook.
+```bash
+pip install -r Requirements.txt
+```
 
-### 4. Upload the Dataset
+### 4. Open the Notebook
+
+Open `Superstore_Sales_EDA.ipynb` using Google Colab or Jupyter Notebook.
+
+### 5. Load the Dataset
 
 Upload `Superstore_Cleaned.xlsx` and update the file path in the notebook if required.
 
-### 5. Run the Notebook
+Run the notebook cells sequentially to reproduce the analysis and visualisations.
 
-Execute the notebook cells step by step to perform data analysis and generate visualizations.
+**Requirements:** Python 3.x and the libraries listed in `Requirements.txt`.
 
-**Requirements:** Python 3.x. Required libraries are listed in `Requirements.txt`.
+## Data Cleaning
 
-## 📊 Exploratory Data Analysis
-
-The following analyses and visualizations were performed:
-
-### Sales Analysis
-
-- Total Sales by Category
-- Total Sales by Sub-Category
-- Total Sales by Customer Segment
-- Total Sales by Region
-- Total Sales by State
-
-### Relationship Analysis
-
-- Sales vs Profit
-- Discount vs Profit
-
-### Distribution Analysis
-
-- Sales Distribution
-- Profit Distribution
-- Quantity Distribution
-- Discount Distribution
-
-### Statistical Analysis
-
-- Correlation Heatmap
-- Boxplot of Sales
-- Boxplot of Profit
-- Boxplot of Discount
-
-## 🧹 Data Cleaning Summary
-
-The original dataset was checked and cleaned before performing EDA.
+The original dataset was inspected and cleaned before performing EDA.
 
 | Details | Before Cleaning | After Cleaning |
 |---|---:|---:|
@@ -138,46 +69,35 @@ The original dataset was checked and cleaned before performing EDA.
 
 ### Cleaning Steps
 
-1. Checked the dataset structure and dimensions.
+1. Inspected the dataset structure, dimensions and data types.
 2. Identified 11 missing values in the Postal Code column.
-3. Filled the missing Postal Code values with 5401 for Burlington, Vermont.
-4. Converted Postal Code into integer data type.
-5. Checked duplicate records.
+3. Filled the missing Postal Code values for Burlington, Vermont, with `05401`.
+4. Stored Postal Code as text to preserve leading zeros.
+5. Checked for duplicate records.
 6. Verified date and numerical data types.
 
-## 💡 Key Insights
+## Key Insights
 
-- Technology generated the highest total sales among the three product categories.
-- Phones and Chairs were among the highest-selling sub-categories.
-- The Consumer segment contributed the highest total sales.
-- The West region recorded the highest total sales.
-- Sales and Profit showed a positive correlation.
-- Discount and Profit showed a negative correlation.
-- Several outliers were identified in Sales and Profit.
-- Higher discount levels were generally associated with lower profits.
+- **Category Performance:** Technology generated the highest total sales among the three product categories.
+- **Sub-Category Performance:** Phones and Chairs were among the highest-selling sub-categories.
+- **Customer Segments:** The Consumer segment contributed the highest total sales.
+- **Regional Performance:** The West region recorded the highest total sales.
+- **Sales and Profit:** Sales and Profit showed a positive correlation.
+- **Discount and Profit:** Discount and Profit showed a negative correlation, indicating that higher discounts were generally associated with lower profitability.
+- **Outlier Detection:** Boxplots revealed outliers in Sales and Profit distributions.
 
-## 🧠 What I Learned
+## What I Learned
 
-Through this project, I gained practical experience in:
+- Identified and handled 11 missing Postal Code values while preserving the correct five-digit format for Burlington, Vermont.
+- Observed a negative relationship between discounts and profit, highlighting the importance of analysing discounting strategies alongside sales performance.
+- Gained practical experience in using Pandas for data cleaning, aggregation and analysis, and Matplotlib and Seaborn for visualisation.
 
-- Loading and exploring real-world datasets.
-- Cleaning and preprocessing data using Pandas.
-- Handling missing values and checking duplicates.
-- Performing data analysis using GroupBy and aggregation.
-- Creating different types of visualizations.
-- Understanding correlation between numerical variables.
-- Identifying outliers using boxplots.
-- Extracting useful insights from business data.
-- Working with Google Colab and Jupyter Notebook.
+## Future Improvements
 
-## 🔮 Future Improvements
-
-- 📊 Create an interactive dashboard using Power BI.
-- 📈 Perform deeper sales and profit analysis.
-- 📅 Analyse monthly and yearly sales trends.
-- 👥 Explore customer purchasing behaviour.
-- 🔍 Perform more detailed statistical analysis.
-- 📉 Investigate the impact of discounts on profitability.
+- Develop an interactive dashboard using Power BI.
+- Analyse monthly and yearly sales trends.
+- Explore customer purchasing behaviour.
+- Investigate the impact of discount levels on profitability.
 
 ## 👨‍💻 Author
 
